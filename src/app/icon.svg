@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0b0a08"/>
+  <!-- struck-stone hand-axe teardrop -->
+  <path d="M16 5.5 C 20 11, 22.5 16, 16 26.5 C 9.5 16, 12 11, 16 5.5 Z" fill="#d97a34"/>
+  <!-- spark -->
+  <circle cx="16" cy="13.5" r="1.7" fill="#0b0a08"/>
+  <path d="M16 9.5 v-2 M16 19.5 v2 M12.6 13.5 h-2 M21.4 13.5 h-2" stroke="#0b0a08" stroke-width="1.1" stroke-linecap="round"/>
+</svg>

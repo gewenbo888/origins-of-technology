@@ -1,0 +1,74 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root { color-scheme: dark; }
+
+  html { scroll-behavior: smooth; }
+
+  html, body {
+    background: theme(colors.bg);
+    color: theme(colors.text);
+    font-family: theme(fontFamily.body);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection { background: theme(colors.ember); color: theme(colors.bg); }
+
+  /* Backdrop: low ember glow from below + faint sediment strata */
+  body::before {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background-image:
+      radial-gradient(ellipse 70% 50% at 50% 108%, rgba(217,122,52,0.08),  transparent 62%),
+      radial-gradient(ellipse 50% 40% at 12% 0%,  rgba(181,68,58,0.045), transparent 66%),
+      radial-gradient(ellipse 55% 45% at 90% 18%, rgba(184,145,90,0.04), transparent 70%);
+  }
+  /* Grain + horizontal strata, like the wall of a dig */
+  body::after {
+    content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 0;
+    background-image:
+      radial-gradient(rgba(236,228,213,0.04) 0.5px, transparent 1px),
+      repeating-linear-gradient(0deg, rgba(236,228,213,0.012) 0px, rgba(236,228,213,0.012) 1px, transparent 1px, transparent 7px);
+    background-size: 23px 23px, 100% 7px;
+    opacity: .7;
+  }
+
+  a { color: inherit; text-decoration: none; transition: color .15s, opacity .15s, border-color .15s; }
+
+  .lang-zh { font-family: theme(fontFamily.zh); letter-spacing: 0; line-height: 1.95; }
+  .lang-zh .display,
+  .lang-zh .monumental { font-family: theme(fontFamily.zhDisplay); letter-spacing: 0.01em; }
+}
+
+@layer components {
+  .label    { @apply font-mono text-[10.5px] uppercase tracking-[0.2em] text-muted; }
+  .micro    { @apply font-mono text-[10px]   uppercase tracking-[0.24em]; }
+  .display  { font-family: theme(fontFamily.display); }
+  .monumental { font-family: theme(fontFamily.monumental); }
+
+  .card {
+    @apply relative border border-line bg-bg-2/70 overflow-hidden;
+    transition: background-color .25s, border-color .25s, transform .25s;
+  }
+  .card:hover { background-color: theme(colors.surface); border-color: theme(colors.line-2); }
+
+  /* Reading column for long-form prose */
+  .prose-oot p { @apply text-[16.5px] leading-[1.85] text-text-2 mb-5; }
+  .lang-zh .prose-oot p { @apply text-[16px] leading-[2]; }
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+  .text-pretty  { text-wrap: pretty; }
+
+  .glow-ember  { filter: drop-shadow(0 0 12px rgba(217,122,52,.45)); }
+  .glow-oxide  { filter: drop-shadow(0 0 10px rgba(181,68,58,.4)); }
+  .glow-flint  { filter: drop-shadow(0 0 10px rgba(125,140,163,.4)); }
+
+  .rule-etched {
+    background-image: linear-gradient(90deg, transparent 0%, theme(colors.line-2) 50%, transparent 100%);
+    height: 1px; border: 0;
+  }
+}
