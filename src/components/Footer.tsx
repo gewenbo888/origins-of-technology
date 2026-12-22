@@ -26,6 +26,12 @@ export default function Footer() {
             <Link href="/thinkers" className="hover:text-text">{t({ en: "The Thinkers", zh: "思想者" })}</Link>
             <Link href="/timeline" className="hover:text-text">{t({ en: "Deep-Time Timeline", zh: "深时间线" })}</Link>
           </div>
+          <div className="flex flex-col gap-2.5 font-mono text-[12px] uppercase tracking-[0.12em] text-muted">
+            <a href="https://psyverse.fun/pay?src=origins-of-technology" target="_blank" rel="noopener noreferrer" className="text-ember hover:opacity-80">{t({ en: "Reality Sovereignty ($29/$49)", zh: "《现实主权》(¥99/¥199)" })}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=origins-of-technology" target="_blank" rel="noopener noreferrer" className="text-bronze-2 hover:opacity-80">{t({ en: "77 AI Kits ($59 Bundle)", zh: "77 套 AI 源码 ($59)" })}</a>
+            <a href="https://ai-for-money.psyverse.fun/?src=origins-of-technology" target="_blank" rel="noopener noreferrer" className="hover:text-text">{t({ en: "AI for Money", zh: "AI 搞钱配方库" })}</a>
+            <a href="https://psyverse.fun/payment?src=origins-of-technology" target="_blank" rel="noopener noreferrer" className="hover:text-text">{t({ en: "Direct Payment", zh: "统一收款通道" })}</a>
+          </div>
         </div>
         <hr className="rule-etched my-8" />
         <div className="flex flex-col gap-2 text-[11.5px] text-dim sm:flex-row sm:items-center sm:justify-between">
