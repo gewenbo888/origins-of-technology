@@ -217,8 +217,8 @@ export default function Home() {
               </h2>
               <p className="mt-3 text-[14.5px] leading-relaxed text-muted">
                 {t({
-                  en: "Reading deep philosophy without owned execution systems still costs builders 20+ hours a week and $1,663 in fragmented SaaS subscriptions. After 29 days auditing 80 live MCP & x402 tools, however, most builders still get stuck wiring tools, so we packaged two direct paths to sovereign assets.",
-                  zh: "只读思想却没有自有执行系统，每周仍会白白烧掉 20 小时与 $1,663 分散软件订阅成本。经过 29 天实测 80 套在线 MCP/x402 工具，但是大多数人仍卡在工具拼接，所以我们把理念压缩为两条可立即交付的主权路径。",
+                  en: "Fragmented SaaS subscriptions and 12% platform cuts drain $1,739 and 20+ hours every week. After 30 days auditing 83 live MCP & x402 tools, however, most builders still get stuck wiring APIs — so we packaged two direct ?sku= paths to owned assets.",
+                  zh: "散买软件订阅与 12% 平台抽成每周白白烧掉 $1,739 与 20+ 小时。经过 30 天实测 83 款在线 MCP/x402 工具，但是大多数人仍卡在工具拼接——因此我们把理念压缩为两条直达 ?sku= 的主权交付路径。",
                 })}
               </p>
             </div>
@@ -226,7 +226,7 @@ export default function Home() {
           <Reveal delay={0.05}>
             <div className="grid gap-4 md:grid-cols-2">
               <a
-                href="https://psyverse.fun/pay?src=origins-of-technology"
+                href="https://psyverse.fun/pay?src=origins-of-technology&sku=master"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="card group flex flex-col justify-between p-6 border-ember/40 hover:border-ember"
@@ -246,35 +246,41 @@ export default function Home() {
                   </p>
                 </div>
                 <span className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-ember">
-                  {t({ en: "Unlock via psyverse.fun/pay →", zh: "前往数字自贩机解锁 →" })}
+                  {t({ en: "Unlock Master Edition via ?sku=master →", zh: "直达自贩机解锁 ?sku=master →" })}
                 </span>
               </a>
               <a
-                href="https://sovereign-ai.psyverse.fun/?src=origins-of-technology"
+                href="https://psyverse.fun/pay?src=origins-of-technology&sku=sovereign-ai#arsenal"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="card group flex flex-col justify-between p-6 border-bronze/40 hover:border-bronze-2"
               >
                 <div>
                   <p className="font-mono text-[10.5px] uppercase tracking-[0.16em] text-bronze-2 mb-2">
-                    {t({ en: "Production Bundle · $59 vs $1,663", zh: "生产级套件 · $59 打包（单买 $1,663）" })}
+                    {t({ en: "All-81-Kit Bundle · $59 vs $1,739 (Save $1,680)", zh: "81 件套源码 · $59 打包（单买 $1,739 · 省 $1,680）" })}
                   </p>
                   <h3 className="display text-2xl text-text group-hover:text-bronze-2 transition-colors">
-                    {t({ en: "Sovereign AI Hub (79 Tools · 77 Kits)", zh: "Sovereign AI Hub（79 工具 · 77 源码包）" })}
+                    {t({ en: "Sovereign AI Hub (83 Tools · 81 Kits)", zh: "Sovereign AI Hub（83 工具 · 81 源码包）" })}
                   </h3>
                   <p className="mt-2 text-[13.5px] leading-relaxed text-muted">
                     {t({
-                      en: "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.",
-                      zh: "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。",
+                      en: "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification and 0% platform cut.",
+                      zh: "83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签，零平台抽成。",
                     })}
                   </p>
                 </div>
                 <span className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-bronze-2">
-                  {t({ en: "Open Sovereign AI Hub →", zh: "进入 Sovereign AI Hub →" })}
+                  {t({ en: "Unlock All-81-Kit ($59) via ?sku=sovereign-ai →", zh: "直达解锁 81 件套 ($59) →" })}
                 </span>
               </a>
             </div>
             <div className="mt-5 flex flex-wrap gap-5 font-mono text-[11px] uppercase tracking-[0.14em] text-muted">
+              <a href="https://sovereign-ai.psyverse.fun/?src=origins-of-technology" target="_blank" rel="noopener noreferrer" className="text-bronze-2 hover:text-ember transition-colors">
+                {t({ en: "Browse 83 Live x402 Tools ↗", zh: "浏览 83 款在线 x402 工具 ↗" })}
+              </a>
+              <a href="https://psyverse.fun/pay?src=origins-of-technology&sku=solofoundry#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-ember transition-colors">
+                {t({ en: "Solo Foundry Kit ($29) ↗", zh: "Solo Foundry 独立建造包 (¥99/$29) ↗" })}
+              </a>
               <a href="https://ai-for-money.psyverse.fun/?src=origins-of-technology" target="_blank" rel="noopener noreferrer" className="hover:text-ember transition-colors">
                 {t({ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" })}
               </a>
