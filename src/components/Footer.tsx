@@ -28,8 +28,9 @@ export default function Footer() {
           </div>
           <div className="flex flex-col gap-2.5 font-mono text-[12px] uppercase tracking-[0.12em] text-muted">
             <a href="https://psyverse.fun/pay?src=origins-of-technology&sku=master" target="_blank" rel="noopener noreferrer" className="text-ember hover:opacity-80">{t({ en: "Reality Sovereignty ($29/$49)", zh: "《现实主权》(¥99/¥199)" })}</a>
-            <a href="https://psyverse.fun/pay?src=origins-of-technology&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="text-bronze-2 hover:opacity-80">{t({ en: "81 AI Kits ($59 Bundle)", zh: "81 套 AI 源码 ($59)" })}</a>
-            <a href="https://sovereign-ai.psyverse.fun/?src=origins-of-technology" target="_blank" rel="noopener noreferrer" className="hover:text-text">{t({ en: "83 Live x402 APIs", zh: "83 款在线 x402 工具" })}</a>
+            <a href="https://psyverse.fun/pay?src=origins-of-technology&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="text-bronze-2 hover:opacity-80">{t({ en: "128 AI Kits ($59 Bundle)", zh: "128 套 AI 源码 ($59)" })}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=origins-of-technology&tier=starter#bundle-checkout" target="_blank" rel="noopener noreferrer" className="hover:text-text">{t({ en: "$9 Starter Pack", zh: "$9 核心 5 件套" })}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=origins-of-technology" target="_blank" rel="noopener noreferrer" className="hover:text-text">{t({ en: "130 Live x402 APIs", zh: "130 款在线 x402 工具" })}</a>
             <a href="https://ai-for-money.psyverse.fun/?src=origins-of-technology" target="_blank" rel="noopener noreferrer" className="hover:text-text">{t({ en: "AI for Money", zh: "AI 搞钱配方库" })}</a>
             <a href="https://psyverse.fun/payment?src=origins-of-technology" target="_blank" rel="noopener noreferrer" className="hover:text-text">{t({ en: "Direct Payment", zh: "统一收款通道" })}</a>
           </div>
